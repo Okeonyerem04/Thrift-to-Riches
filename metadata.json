@@ -1,0 +1,8 @@
+{
+  "name": "Thrifting for Riches",
+  "description": "A 5-day fast-track course to master the pre-owned cloth (Okirika) business, tailored for the Nigerian market. Learn everything from sourcing to scaling with a low startup capital.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
